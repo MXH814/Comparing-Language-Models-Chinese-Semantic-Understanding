@@ -8,6 +8,7 @@
 - `download_models.sh`: 推荐模型的 `git clone` 下载命令。一次只下载一个模型，避免磁盘不足。
 - `run_inference.py`: 统一推理脚本，支持 Qwen、ChatGLM、Baichuan 等本地模型目录。
 - `prompts.json`: 作业要求中的 5 个中文语义理解测试题。
+- `hw3_2451753_马祥珲.docx`: 报告文档。
 
 ## 魔搭 Notebook 操作步骤
 
